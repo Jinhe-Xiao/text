@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>肌少症康复指导</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1>不失一"肌"：精准干预，让肌少症无机可乘</h1>
+            <p>基于科学的肌少症康复指导方案</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>肌少症：不容忽视的健康问题</h2>
+                    <p>肌少症是一种与年龄相关的肌肉质量和力量下降的疾病，影响着约10%-27%的老年人，60岁以上人群中每3人就有1人受影响。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="risk-calculator">
+            <div class="container">
+                <h2>肌少症风险自测计算器</h2>
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label for="age">年龄：</label>
+                        <input type="number" id="age" min="40" max="100" placeholder="请输入年龄">
+                    </div>
+                    <div class="form-group">
+                        <label for="calf-circumference">小腿围（cm）：</label>
+                        <input type="number" id="calf-circumference" min="20" max="50" step="0.1" placeholder="请输入小腿围">
+                    </div>
+                    <div class="form-group">
+                        <label for="grip-strength">握力（kg）：</label>
+                        <input type="number" id="grip-strength" min="5" max="100" step="0.5" placeholder="请输入握力">
+                    </div>
+                    <button id="calculate-btn">评估风险</button>
+                    <div id="result" class="result"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="training-prescriptions">
+            <div class="container">
+                <h2>训练处方</h2>
+                
+                <div class="prescription-card">
+                    <h3>下肢力量处方训练</h3>
+                    <div class="exercise-animation lower-body"></div>
+                    <div class="exercise-steps">
+                        <div class="step">
+                            <span class="step-number">1</span>
+                            <p>坐姿抬腿：坐在椅子上，缓慢抬起一侧腿，保持5秒，放下</p>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">2</span>
+                            <p>坐姿站起：从椅子上站起，保持平衡，再坐下</p>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">3</span>
+                            <p>扶椅半蹲：手扶椅背，缓慢下蹲，保持5秒，站起</p>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">4</span>
+                            <p>单脚站立：扶稳后单脚站立，保持平衡10秒</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="prescription-card">
+                    <h3>上肢力量处方训练</h3>
+                    <div class="exercise-animation upper-body"></div>
+                    <div class="exercise-steps">
+                        <div class="step">
+                            <span class="step-number">1</span>
+                            <p>对墙推（准备）：面对墙壁，双手撑墙</p>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">2</span>
+                            <p>对墙推（动作）：缓慢向墙壁靠近，再推回</p>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">3</span>
+                            <p>肩外展：双臂侧平举，保持5秒，放下</p>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">4</span>
+                            <p>臂屈伸：双臂弯曲，再伸直</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="prescription-card">
+                    <h3>核心力量处方训练</h3>
+                    <div class="exercise-animation core"></div>
+                    <div class="exercise-steps">
+                        <div class="step">
+                            <span class="step-number">1</span>
+                            <p>桥式：仰卧，双腿弯曲，臀部抬起，保持5秒</p>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">2</span>
+                            <p>死虫式：仰卧，手臂和腿抬起，交替放下</p>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">3</span>
+                            <p>侧桥：侧卧，用肘部支撑，抬起臀部</p>
+                        </div>
+                        <div class="step">
+                            <span class="step-number">4</span>
+                            <p>猫牛式：跪姿，交替弓背和塌腰</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="nutrition-plan">
+            <div class="container">
+                <h2>营养支持方案</h2>
+                <div class="nutrition-content">
+                    <div class="nutrition-header" id="nutrition-toggle">
+                        <h3>每日蛋白质摄入：1.2-1.5g/kg</h3>
+                        <span class="toggle-icon">+</span>
+                    </div>
+                    <div class="nutrition-details" id="nutrition-details">
+                        <div class="nutrition-item">
+                            <h4>蛋白质来源</h4>
+                            <ul>
+                                <li>优质蛋白质：鸡蛋、牛奶、鱼肉、鸡肉、豆制品</li>
+                                <li>植物蛋白质：豆类、坚果、全谷物</li>
+                            </ul>
+                        </div>
+                        <div class="nutrition-item">
+                            <h4>饮食建议</h4>
+                            <ul>
+                                <li>每日3-4次蛋白质摄入，每次20-30g</li>
+                                <li>配合足够的碳水化合物和健康脂肪</li>
+                                <li>补充维生素D和钙，促进肌肉健康</li>
+                                <li>保持充足的水分摄入</li>
+                            </ul>
+                        </div>
+                        <div class="nutrition-item">
+                            <h4>营养补充</h4>
+                            <ul>
+                                <li>必要时可考虑蛋白质粉补充</li>
+                                <li>咨询医生或营养师制定个性化方案</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="misconceptions">
+            <div class="container">
+                <h2>走出误区：科学防治肌少症</h2>
+                <div class="misconception-list">
+                    <div class="misconception-item">
+                        <h4>误区一：肌少症是正常衰老现象？</h4>
+                        <p>不是。肌少症是一种可预防、可治疗的疾病，早期干预效果显著。</p>
+                    </div>
+                    <div class="misconception-item">
+                        <h4>误区二：只有老年人才会得肌少症？</h4>
+                        <p>不是。40岁后肌肉质量就开始逐渐下降，早预防早干预很重要。</p>
+                    </div>
+                    <div class="misconception-item">
+                        <h4>误区三：锻炼会伤膝盖？</h4>
+                        <p>正确的锻炼方式不会伤膝盖，反而能增强关节周围肌肉，保护关节。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="action-steps">
+            <div class="container">
+                <h2>现在做三件事</h2>
+                <div class="steps-list">
+                    <div class="action-step">
+                        <span class="step-number">1</span>
+                        <p>测量小腿围和握力，评估自己的肌少症风险</p>
+                    </div>
+                    <div class="action-step">
+                        <span class="step-number">2</span>
+                        <p>开始每周3-5次的力量训练，每次20-30分钟</p>
+                    </div>
+                    <div class="action-step">
+                        <span class="step-number">3</span>
+                        <p>调整饮食，增加蛋白质摄入，保持健康生活方式</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 肌少症康复指导 | 基于科学研究和临床实践</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
